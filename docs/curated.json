@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-12T18:12:05Z",
+ "updated": "2026-12-13T17:39:40Z",
  "stations": [
   {
    "name": "Süper FM",
@@ -1003,7 +1003,7 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "slow",
-   "ok": true
+   "ok": false
   },
   {
    "name": "Kiss Türk Slow",
