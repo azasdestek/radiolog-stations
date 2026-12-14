@@ -129,11 +129,12 @@
   },
   {
     "name": "Virgin Radio Türkiye",
-    "url": "http://29103.live.streamtheworld.com/VIRGIN_RADIO_SC",
+    "url": "http://29344.live.streamtheworld.com:3690/VIRGIN_RADIO_SC",
     "country": "Türkiye",
     "countryCode": "TR",
     "tags": "pop",
-    "favicon": null
+    "favicon": "https://i.karnavalcdn.com/media/site_media/icons/android-icon-192x192.png",
+    "uuid": "960969eb-0601-11e8-ae97-52543be04c81"
   },
   {
     "name": "Joy Türk",
@@ -145,11 +146,12 @@
   },
   {
     "name": "Radyo Mydonose",
-    "url": "https://29083.live.streamtheworld.com/RADIO_MYDONOSE128AAC.aac",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_MYDONOSE128AAC.aac?/;stream.mp3",
     "country": "Türkiye",
     "countryCode": "TR",
     "tags": "pop",
-    "favicon": null
+    "favicon": null,
+    "uuid": "b079cee2-e25c-486c-8009-64d4b3a52808"
   },
   {
     "name": "Mydonose Türk",
@@ -794,7 +796,7 @@
   },
   {
     "name": "Borusan Klasik",
-    "url": "http://22653.live.streamtheworld.com/BORUSAN_KLASIKAAC_SC",
+    "url": "http://25633.live.streamtheworld.com/BORUSAN_KLASIKAAC_SC",
     "country": "Türkiye",
     "countryCode": "TR",
     "tags": "klasik",
