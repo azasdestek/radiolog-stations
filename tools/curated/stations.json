@@ -17,11 +17,12 @@
   },
   {
     "name": "Power FM",
-    "url": "https://listen.powerapp.com.tr/powerfm/256/chunks.m3u8",
+    "url": "https://live.powerapp.com.tr/powerfmadver/mpeg/icecast.audio",
     "country": "Türkiye",
     "countryCode": "TR",
     "tags": "pop",
-    "favicon": null
+    "favicon": null,
+    "uuid": "794cc597-df09-49e6-959c-2dfe1ffa98ff"
   },
   {
     "name": "Power Türk",
