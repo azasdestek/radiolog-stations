@@ -8,7 +8,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.superfmradyo.com.tr/img/logo.png"
   },
   {
    "name": "Metro FM",
@@ -16,7 +17,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": true,
+   "favicon": "https://mediacdns.karnaval.com/media/station_media/2/icons/apple-touch-icon-180x180.png"
   },
   {
    "name": "Power FM",
@@ -25,7 +27,8 @@
    "countryCode": "TR",
    "tags": "pop",
    "uuid": "794cc597-df09-49e6-959c-2dfe1ffa98ff",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.powerapp.com.tr/i/favicov2/apple-icon-180x180.png?v=1054"
   },
   {
    "name": "Power Türk",
@@ -33,7 +36,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.powerapp.com.tr/i/favicov2/apple-icon-180x180.png?v=1054"
   },
   {
    "name": "Kral FM",
@@ -41,7 +45,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.kralmuzik.com.tr/app/themes/kral/assets/images/kralmuzik_logo.png?v=2"
   },
   {
    "name": "Kral Pop",
@@ -57,7 +62,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": true,
+   "favicon": "https://cdn.radyofenomen.com/image/200x200/u/Channels/v2/logo_20.png?v="
   },
   {
    "name": "Fenomen Türk",
@@ -65,7 +71,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": true,
+   "favicon": "https://cdn.radyofenomen.com/image/200x200/u/Channels/v2/logo_20.png?v="
   },
   {
    "name": "Fenomen Pop",
@@ -73,7 +80,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": true,
+   "favicon": "https://cdn.radyofenomen.com/image/200x200/u/Channels/v2/logo_20.png?v="
   },
   {
    "name": "Fenomen Karışık",
@@ -81,7 +89,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": true,
+   "favicon": "https://cdn.radyofenomen.com/image/200x200/u/Channels/v2/logo_20.png?v="
   },
   {
    "name": "Fenomen Akustik",
@@ -89,7 +98,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": true,
+   "favicon": "https://cdn.radyofenomen.com/image/200x200/u/Channels/v2/logo_20.png?v="
   },
   {
    "name": "Best FM",
@@ -97,7 +107,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.bestfm.com.tr/wp-content/uploads/2024/12/LOGOWHITE-2-1.png"
   },
   {
    "name": "Radyo Viva",
@@ -105,7 +116,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.radyoviva.com.tr/viva-favicon.png"
   },
   {
    "name": "Show Radyo",
@@ -113,7 +125,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": true,
+   "favicon": "https://i.showradyo.com.tr/2/96/96/images/2025/07/28/show-radyo-logo-siyah-kare-1080x1080-3FlYmzPm.jpg"
   },
   {
    "name": "Alem FM",
@@ -121,7 +134,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.alemfm.com/assets/img/alemfm-apple-touch-icon.png"
   },
   {
    "name": "Pal FM",
@@ -129,7 +143,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": true,
+   "favicon": "https://ik.imagekit.io/eywz9hvpg/pal/media/site_settings/favicon.ico"
   },
   {
    "name": "Virgin Radio Türkiye",
@@ -147,7 +162,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": true,
+   "favicon": "https://mediacdns.karnaval.com/media/site_media/icons/apple-icon-180x180.png"
   },
   {
    "name": "Radyo Mydonose",
@@ -156,7 +172,8 @@
    "countryCode": "TR",
    "tags": "pop",
    "uuid": "b079cee2-e25c-486c-8009-64d4b3a52808",
-   "ok": true
+   "ok": true,
+   "favicon": "https://mediacdns.karnaval.com/media/site_media/icons/apple-icon-180x180.png"
   },
   {
    "name": "Mydonose Türk",
@@ -164,7 +181,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": true,
+   "favicon": "https://mediacdns.karnaval.com/media/site_media/icons/apple-icon-180x180.png"
   },
   {
    "name": "Süper 2",
@@ -172,7 +190,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": true,
+   "favicon": "https://mediacdns.karnaval.com/media/site_media/icons/apple-icon-180x180.png"
   },
   {
    "name": "İstanbul FM",
@@ -180,7 +199,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.istanbulfm.com.tr/assets/logo.png"
   },
   {
    "name": "Power Pop",
@@ -188,7 +208,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.powerapp.com.tr/i/favicov2/apple-icon-120x120.png?v=817"
   },
   {
    "name": "Power Love",
@@ -196,7 +217,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.powerapp.com.tr/i/favicov2/apple-icon-120x120.png?v=825"
   },
   {
    "name": "Power Plus",
@@ -204,7 +226,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.powerapp.com.tr/i/favicov2/apple-icon-180x180.png?v=1054"
   },
   {
    "name": "Power Gold",
@@ -212,7 +235,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.powerapp.com.tr/i/favicov2/apple-icon-180x180.png?v=1054"
   },
   {
    "name": "Powertürk Taptaze",
@@ -220,7 +244,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.powerapp.com.tr/i/favicov2/apple-icon-180x180.png?v=1054"
   },
   {
    "name": "Radyo D",
@@ -260,7 +285,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": false
+   "ok": false,
+   "favicon": "https://www.numberone.com.tr/wp-content/uploads/2015/11/cropped-logo-e1454574774772-192x192.jpg"
   },
   {
    "name": "Best of Number 1",
@@ -268,7 +294,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": false
+   "ok": false,
+   "favicon": "https://www.numberone.com.tr/wp-content/uploads/2015/11/cropped-logo-e1454574774772-192x192.jpg"
   },
   {
    "name": "Baby Joy",
@@ -276,7 +303,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": false
+   "ok": false,
+   "favicon": "https://mediacdns.karnaval.com/media/site_media/icons/apple-icon-180x180.png"
   },
   {
    "name": "Yeni Pop",
@@ -292,7 +320,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": true,
+   "favicon": "https://kissapp.com.tr/content/files/IIMG_BE9E7FDE-27B7-466A-BE72-C344A3DCCD4C.jpg"
   },
   {
    "name": "Kiss Genç",
@@ -332,7 +361,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.ligradyo.com.tr/assets/img/ligradyo-apple-touch-icon.png"
   },
   {
    "name": "Ostim Radyo",
@@ -340,7 +370,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.ostimradyo.com/wp-content/uploads/2021/09/cropped-ostim-fav-192x192.png"
   },
   {
    "name": "Radio Line",
@@ -348,7 +379,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": true,
+   "favicon": "https://radioline.fm/wp-content/uploads/2026/02/cropped-radioline_logo-192x192.png"
   },
   {
    "name": "Standart FM",
@@ -372,7 +404,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": true,
+   "favicon": "https://radioglamorize.com/wp-content/uploads/2020/05/cropped-sdiavatar2-180x180.png"
   },
   {
    "name": "Beste FM Mix",
@@ -404,7 +437,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": true,
+   "favicon": "https://mediacdns.karnaval.com/media/site_media/icons/apple-icon-180x180.png"
   },
   {
    "name": "Radyo Eksen",
@@ -428,7 +462,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "rock",
-   "ok": true
+   "ok": true,
+   "favicon": "https://mediacdns.karnaval.com/media/site_media/icons/apple-icon-180x180.png"
   },
   {
    "name": "Rock Station",
@@ -444,7 +479,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "rock",
-   "ok": true
+   "ok": true,
+   "favicon": "https://kafaradyo.com/icon.png?icon.3ba_xivvk-5ox.png"
   },
   {
    "name": "Garaj Radyo",
@@ -460,7 +496,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "rock",
-   "ok": false
+   "ok": false,
+   "favicon": "https://therock.com.tr/images/favicon.png"
   },
   {
    "name": "Mood Rock",
@@ -476,7 +513,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "rock",
-   "ok": true
+   "ok": true,
+   "favicon": "https://turkrockfm.com/wp-content/uploads/2023/01/turkrockfm-small-logo.png"
   },
   {
    "name": "RadioTEDU Rock",
@@ -484,7 +522,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "rock",
-   "ok": true
+   "ok": true,
+   "favicon": "https://radiotedu.com/wp-content/uploads/2026/08/radiotedu-station-logos-v2/radiotedu-rock.png"
   },
   {
    "name": "Frigbo",
@@ -500,7 +539,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "rock",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.powerapp.com.tr/i/favicov2/apple-icon-120x120.png?v=843"
   },
   {
    "name": "NTV Radyo",
@@ -508,7 +548,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "haber",
-   "ok": true
+   "ok": true,
+   "favicon": "https://cdn.ntvradyo.com.tr/touch-icon.png"
   },
   {
    "name": "CNN Türk Radyo",
@@ -524,7 +565,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "haber",
-   "ok": false
+   "ok": false,
+   "favicon": "https://www.haberturkradyo.com.tr/favicon.ico?favicon.32slbpobrjj5s.ico"
   },
   {
    "name": "A Haber Radyo",
@@ -540,7 +582,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "haber",
-   "ok": true
+   "ok": true,
+   "favicon": "https://i.tmgrup.com.tr/apara/site/v1/i/favicon.png"
   },
   {
    "name": "TRT Radyo Haber",
@@ -548,7 +591,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "haber",
-   "ok": true
+   "ok": true,
+   "favicon": "https://cdn-i.pr.trt.com.tr/trtdinle//w410/h315/q70/12530424_0-0-2048-1536.jpeg"
   },
   {
    "name": "Bloomberg HT Radyo",
@@ -564,7 +608,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "haber",
-   "ok": true
+   "ok": true,
+   "favicon": "https://tgrtfm.com.tr/wp-content/uploads/2025/01/favicon.png"
   },
   {
    "name": "Radyo 24",
@@ -596,7 +641,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "spor",
-   "ok": true
+   "ok": true,
+   "favicon": "https://radyospor.com/images/apple-icon-180x180.png"
   },
   {
    "name": "A Spor Radyo",
@@ -638,7 +684,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "dini",
-   "ok": true
+   "ok": true,
+   "favicon": "https://akra.media/apple-touch-icon.png"
   },
   {
    "name": "Semerkand Radyo",
@@ -654,7 +701,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "dini",
-   "ok": true
+   "ok": true,
+   "favicon": "https://i.tmgrup.com.tr/vavradyo/site/v2/c/i/apple-touch-icon-new-120x120.png"
   },
   {
    "name": "Risalet Radyo",
@@ -702,7 +750,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "dini",
-   "ok": false
+   "ok": false,
+   "favicon": "https://radio.mihr.com/api/station/6/art/9a76153b3003c3b5e252be87-1663451578.jpg"
   },
   {
    "name": "Radyo 7",
@@ -710,7 +759,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "dini",
-   "ok": true
+   "ok": true,
+   "favicon": "https://cdn.kanal7.com/radyo7//application/assets/home/common/images/apple-touch-icon-114x114.png"
   },
   {
    "name": "Moral FM",
@@ -742,7 +792,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "dini",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.erkamradyo.com/images/mobil.png"
   },
   {
    "name": "İhya FM",
@@ -750,7 +801,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "dini",
-   "ok": true
+   "ok": true,
+   "favicon": "https://ihyafm.com.tr/public/logo.png"
   },
   {
    "name": "Ribat FM",
@@ -798,7 +850,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "klasik",
-   "ok": true
+   "ok": true,
+   "favicon": "https://cdn-i.pr.trt.com.tr/trtdinle//w360/q70/12467462.jpeg"
   },
   {
    "name": "Borusan Klasik",
@@ -807,7 +860,8 @@
    "countryCode": "TR",
    "tags": "klasik",
    "uuid": "ccfd28c8-9f0a-11e9-a787-52543be04c81",
-   "ok": true
+   "ok": true,
+   "favicon": "https://mediacdns.karnaval.com/media/site_media/icons/apple-icon-180x180.png"
   },
   {
    "name": "TRT Nağme",
@@ -815,7 +869,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "klasik",
-   "ok": true
+   "ok": true,
+   "favicon": "https://cdn-i.pr.trt.com.tr/trtdinle//w768/q70/12467465.jpeg"
   },
   {
    "name": "RadioTEDU Classic",
@@ -823,7 +878,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "klasik",
-   "ok": true
+   "ok": true,
+   "favicon": "https://radiotedu.com/wp-content/uploads/2026/08/radiotedu-station-logos-v2/radiotedu-classic.png"
   },
   {
    "name": "RadioTEDU Classic FLAC",
@@ -831,7 +887,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "klasik",
-   "ok": true
+   "ok": true,
+   "favicon": "https://radiotedu.com/wp-content/uploads/2026/08/radiotedu-station-logos-v2/radiotedu-classic.png"
   },
   {
    "name": "İTÜ Klasik",
@@ -863,7 +920,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "klasik",
-   "ok": true
+   "ok": true,
+   "favicon": "https://paldigital.com.tr/favicon.ico"
   },
   {
    "name": "Klas Radyo",
@@ -879,7 +937,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "slow",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.powerapp.com.tr/i/favicov2/apple-icon-180x180.png?v=1054"
   },
   {
    "name": "Slow Türk",
@@ -887,7 +946,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "slow",
-   "ok": false
+   "ok": false,
+   "favicon": "https://www.slowturk.com.tr/images/android-icon-192x192.png"
   },
   {
    "name": "Damar Türk FM",
@@ -919,7 +979,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "slow",
-   "ok": true
+   "ok": true,
+   "favicon": "https://radyoalaturka.com.tr/site/assets/img/alaturkaLogo.png"
   },
   {
    "name": "Pal Nostalji",
@@ -927,7 +988,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "slow",
-   "ok": true
+   "ok": true,
+   "favicon": "https://ik.imagekit.io/eywz9hvpg/pal/media/site_settings/favicon.ico"
   },
   {
    "name": "Aşk FM",
@@ -943,7 +1005,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "slow",
-   "ok": true
+   "ok": true,
+   "favicon": "https://kalpfm.com/favicon.ico"
   },
   {
    "name": "Radyo 45'lik",
@@ -951,7 +1014,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "slow",
-   "ok": true
+   "ok": true,
+   "favicon": "https://radyo45lik.com/wp-content/uploads/2022/11/45lik-logo_2020-sade_guncel-fav2.png"
   },
   {
    "name": "Baba Radyo",
@@ -959,7 +1023,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "slow",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.babaradyo.com/wp-content/uploads/2025/01/cropped-baba-radyo-23-180x180.png"
   },
   {
    "name": "Karma Türk Slow",
@@ -991,7 +1056,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "slow",
-   "ok": true
+   "ok": true,
+   "favicon": "https://radyoduygusal.com/uploads/favicon/oooooooo.jpg"
   },
   {
    "name": "Gözyaşı FM",
@@ -1111,7 +1177,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "slow",
-   "ok": true
+   "ok": true,
+   "favicon": "https://kalbedokunansarkilar.com.tr/uploads/logom/xlogo_1.png"
   },
   {
    "name": "DT Nostalji",
@@ -1127,7 +1194,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "jazz",
-   "ok": true
+   "ok": true,
+   "favicon": "https://kiyimuzik.com/apple-touch-icon.png"
   },
   {
    "name": "RadioTEDU Jazz",
@@ -1135,7 +1203,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "jazz",
-   "ok": true
+   "ok": true,
+   "favicon": "https://radiotedu.com/wp-content/uploads/2026/08/radiotedu-station-logos-v2/radiotedu-jazz.png"
   },
   {
    "name": "RadioTEDU Jazz FLAC",
@@ -1143,7 +1212,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "jazz",
-   "ok": true
+   "ok": true,
+   "favicon": "https://radiotedu.com/wp-content/uploads/2026/08/radiotedu-station-logos-v2/radiotedu-jazz.png"
   },
   {
    "name": "Power Dance",
@@ -1151,7 +1221,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "dans",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.powerapp.com.tr/i/favicov2/apple-icon-180x180.png?v=1054"
   },
   {
    "name": "Powertürk Dans",
@@ -1159,7 +1230,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "dans",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.powerapp.com.tr/i/favicov2/apple-icon-180x180.png?v=1054"
   },
   {
    "name": "Dinamo.FM Deep",
@@ -1167,7 +1239,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "dans",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.dinamo.fm/favicons/dinamo-deep-favicon.jpg"
   },
   {
    "name": "Dinamo.FM Sleep",
@@ -1175,7 +1248,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "dans",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.dinamo.fm/favicons/dinamo-sleep-favicon.jpg"
   },
   {
    "name": "Dinamo.FM Discotheque",
@@ -1183,7 +1257,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "dans",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.dinamo.fm/favicons/dinamo-disco-favicon.jpg"
   },
   {
    "name": "Dinamo.FM Caffe",
@@ -1191,7 +1266,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "dans",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.dinamo.fm/favicons/dinamo-caffe-favicon.jpg"
   },
   {
    "name": "Dinamo.FM Legacy",
@@ -1199,7 +1275,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "dans",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.dinamo.fm/favicons/dinamo-legacy-favicon.jpg"
   },
   {
    "name": "Dinamo.FM Fluent",
@@ -1207,7 +1284,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "dans",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.dinamo.fm/favicons/dinamo-fluent-favicon.jpg"
   },
   {
    "name": "Dinamo.FM Smog",
@@ -1215,7 +1293,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "dans",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.dinamo.fm/favicons/dinamo-smog-favicon.jpg"
   },
   {
    "name": "Dinamo.FM Locodyno",
@@ -1223,7 +1302,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "dans",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.dinamo.fm/favicons/dinamo-locodyno-favicon.jpg"
   },
   {
    "name": "Danceland",
@@ -1263,7 +1343,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "dans",
-   "ok": true
+   "ok": true,
+   "favicon": "https://loopsradio.com/wp-content/uploads/2023/09/cropped-Favicon-192x192.png"
   },
   {
    "name": "Loops Radio Techno",
@@ -1271,7 +1352,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "dans",
-   "ok": true
+   "ok": true,
+   "favicon": "https://loopsradio.com/wp-content/uploads/2023/09/cropped-Favicon-192x192.png"
   },
   {
    "name": "Loops Radio Progressive",
@@ -1279,7 +1361,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "dans",
-   "ok": true
+   "ok": true,
+   "favicon": "https://loopsradio.com/wp-content/uploads/2023/09/cropped-Favicon-192x192.png"
   },
   {
    "name": "Loops Radio Elektronica",
@@ -1287,7 +1370,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "dans",
-   "ok": true
+   "ok": true,
+   "favicon": "https://loopsradio.com/wp-content/uploads/2023/09/cropped-Favicon-192x192.png"
   },
   {
    "name": "Pash Pash Radio",
@@ -1311,7 +1395,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "dans",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.powerapp.com.tr/i/favicov2/apple-icon-180x180.png?v=1054"
   },
   {
    "name": "Power XL",
@@ -1319,7 +1404,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "dans",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.powerapp.com.tr/i/favicov2/apple-icon-180x180.png?v=1054"
   },
   {
    "name": "PowerTürk Rap",
@@ -1327,7 +1413,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "rap",
-   "ok": true
+   "ok": true,
+   "favicon": "https://cdn.powergroup.com.tr/image/90x90/powerapp/channels/v3/logo_1403.png"
   },
   {
    "name": "Number 1 Türk Rap",
@@ -1335,7 +1422,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "rap",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.numberone.com.tr/wp-content/uploads/2015/11/cropped-logo-e1454574774772-192x192.jpg"
   },
   {
    "name": "Best Rap",
@@ -1359,7 +1447,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "turkish",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.trtdinle.com/icon-192x192.png"
   },
   {
    "name": "Türkülerle Türkiye",
@@ -1391,7 +1480,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "retro",
-   "ok": true
+   "ok": true,
+   "favicon": "https://onlineradio.com.tr/images/50_radio.png"
   },
   {
    "name": "90'lar Radyo Home",
@@ -1439,7 +1529,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "retro",
-   "ok": true
+   "ok": true,
+   "favicon": "https://mediacdns.karnaval.com/media/station_media/41/logos/android_default_logo.png"
   },
   {
    "name": "Radyo 90",
@@ -1495,7 +1586,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "retro",
-   "ok": true
+   "ok": true,
+   "favicon": "https://radyo45lik.com/wp-content/uploads/2022/11/45lik-logo_2020-sade_guncel-fav2.png"
   },
   {
    "name": "Turkuvaz Romantik",
@@ -1519,7 +1611,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "chill",
-   "ok": true
+   "ok": true,
+   "favicon": "https://radiotedu.com/wp-content/uploads/2026/08/radiotedu-station-logos-v2/radiotedu-lo-fi.png"
   },
   {
    "name": "RadioTEDU Energize",
@@ -1527,7 +1620,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "chill",
-   "ok": true
+   "ok": true,
+   "favicon": "https://radiotedu.com/wp-content/uploads/2026/08/radiotedu-station-logos-v2/radiotedu-energize.png"
   },
   {
    "name": "Easyland",
@@ -1559,7 +1653,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "chill",
-   "ok": true
+   "ok": true,
+   "favicon": "https://kiyimuzik.com/apple-touch-icon.png"
   },
   {
    "name": "Dünyadan Sesler",
@@ -1591,7 +1686,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "sanat",
-   "ok": true
+   "ok": true,
+   "favicon": "https://ik.fskit.net/radyohome/media/station/26/logo_square.png"
   },
   {
    "name": "Karadeniz FM",
@@ -1599,7 +1695,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://static.wixstatic.com/media/9477e9_88c8630d8926464eac285c1df9d8ce54~mv2.png/v1/fill/w_350,h_350,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/karadeniz-fm-logopng.png"
   },
   {
    "name": "Karadeniz Türk",
@@ -1641,7 +1738,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://radyokaradeniz.com/uploads/settings/logo_69fcfb84e4cd6.png"
   },
   {
    "name": "Radyo 2000 İstanbul",
@@ -1657,7 +1755,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "http://www.otomobil.com.tr/wp-content/uploads/2012/04/RADYO_TRAFIK_1.jpg"
   },
   {
    "name": "Radio 44 Malatya",
@@ -1673,7 +1772,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://radyoseymen.com.tr/wp-content/uploads/2026/03/cropped-radyoseymen-favicon-192x192.png"
   },
   {
    "name": "Adana FM",
@@ -1689,7 +1789,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": false
+   "ok": false,
+   "favicon": "https://static.wixstatic.com/media/9477e9_5d00a2e59e4d4bada251627401f75c91~mv2.png/v1/fill/w_150,h_114,al_c,q_85,usm_0.66_1.00_0.01/KENT_FM_LOGO.webp"
   },
   {
    "name": "Kayseri Gözde FM",
@@ -1705,7 +1806,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://tarsusfm.com.tr/img/apple-touch-icon.png"
   },
   {
    "name": "Erzincan Cem Radyo",
@@ -1729,7 +1831,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.radyo35.com/assets/img/apple-touch-icon.png?v=1796040893"
   },
   {
    "name": "Radyo Banko",
@@ -1737,7 +1840,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://radyobanko.com/wp-content/uploads/2024/11/favicon.png"
   },
   {
    "name": "Radyo Yaren",
@@ -1745,7 +1849,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://radyoyaren.com.tr/fav/apple-touch-icon.png"
   },
   {
    "name": "Yaren FM",
@@ -1761,7 +1866,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.kentfm955.com.tr/icons/radyokent_logo_tunein_512.png"
   },
   {
    "name": "Radyo 37",
@@ -1769,7 +1875,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "http://www.radyo37.com.tr/app-icon/180.png?v=4c03eb00"
   },
   {
    "name": "Tempo FM",
@@ -1777,7 +1884,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.termetempofm.com.tr/uploads/logo/LOGO_3_1.jpg"
   },
   {
    "name": "Radyo Mars",
@@ -1801,7 +1909,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://dedebilisim.com.tr/uploads/settings/1779818800_DedeBili%C5%9Fim%20logo%20yaz%C4%B1-crop.png"
   },
   {
    "name": "Espiye FM",
@@ -1809,7 +1918,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.espiyeninsesi.com.tr/uploads/logo/radyo_logosu2.png"
   },
   {
    "name": "Radyo Bi̇tlİs Eren",
@@ -1817,7 +1927,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://radyo.beu.edu.tr/assets/custom/image/logo_beu_turkuaz.png"
   },
   {
    "name": "Bitlis FM",
@@ -1825,7 +1936,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.bitlisfm.com.tr/wp-content/uploads/2024/12/bitlisfm_logo.png"
   },
   {
    "name": "Muş FM",
@@ -1841,7 +1953,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.radyozergan.com/icon.php?s=192"
   },
   {
    "name": "Radyo Karakoçan",
@@ -1857,7 +1970,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.radyodogubayazit.com/img/logo7.png"
   },
   {
    "name": "Radyo Munzur",
@@ -1905,7 +2019,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://bodrumfm.org/icon-192.png"
   },
   {
    "name": "Mega Radyo İskenderun",
@@ -1929,7 +2044,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.radyotulu.com/images/tulu-radyo-logo.png"
   },
   {
    "name": "Radyo Nida",
@@ -1937,7 +2053,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.radyonida.com.tr/logo.png"
   },
   {
    "name": "MK Radyo",
@@ -1953,7 +2070,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://hatayradyosu.com/resgenel/radyo/tempo.jpg"
   },
   {
    "name": "Renk FM Hatay",
@@ -2009,7 +2127,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.sivasfm.com.tr/wp-content/uploads/2021/10/favico.png"
   },
   {
    "name": "Radyo 13 FM",
@@ -2017,7 +2136,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.radyo13.com.tr/wp-content/uploads/2022/10/WhatsApp_Image_2022-10-11_at_15.27.31-removebg-preview.png"
   },
   {
    "name": "Radyo Maksat",
@@ -2043,7 +2163,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://durakplus.com/apple-icon.png?apple-icon.1-pku6ibo-tuq.png"
   },
   {
    "name": "Beyaz TV",
@@ -2059,7 +2180,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": false
+   "ok": false,
+   "favicon": "https://s.halktv.com.tr/assets/web/favicons/apple-icon-180x180.png"
   },
   {
    "name": "TRT FM",
@@ -2067,7 +2189,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS26l-9JbeXAZk9az8cBWQ6XUCOvUki-hZQaTVV0BRfvw&s=10"
   },
   {
    "name": "TRT Radyo 1",
@@ -2075,7 +2198,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://static.wikia.nocookie.net/logopedia/images/2/27/TRT_Radyo_1_logo.svg/revision/latest/scale-to-width-down/300?cb=20211026160210"
   },
   {
    "name": "TRT Antalya",
@@ -2083,7 +2207,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://trt-public-static.trt.com.tr/eradyo/public/dm_upload/modul2/25a3f157-c5a0-4506-b513-5e63518173bb.png"
   },
   {
    "name": "TRT Çukurova",
@@ -2091,7 +2216,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://trt-public-static.trt.com.tr/eradyo/public/dm_upload/modul2/12de3bf5-2267-4eea-9e1c-22cec7288294.png"
   },
   {
    "name": "TRT Trabzon",
@@ -2099,7 +2225,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://trt-public-static.trt.com.tr/eradyo/public/dm_upload/modul2/da27e57f-8cc2-4c2b-ad46-a90350e38f14.png"
   },
   {
    "name": "TRT Erzurum",
@@ -2107,7 +2234,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://trt-public-static.trt.com.tr/eradyo/public/dm_upload/modul2/60b756f6-d53d-42dd-909b-7e09f2c38d82.png"
   },
   {
    "name": "TRT Diyarbakır",
@@ -2115,7 +2243,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://trt-public-static.trt.com.tr/eradyo/public/dm_upload/modul2/41d20783-0d27-48af-a16b-d1df88610d70.png"
   },
   {
    "name": "TRT Radyo Kurdî",
@@ -2123,7 +2252,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://trtkurdi.com.tr/kurdi_assets/img/fav-logo/76x76_kurdi.png"
   },
   {
    "name": "TRT Memleketim FM",
@@ -2131,7 +2261,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://trt-public-static.trt.com.tr/eradyo/public/dm_upload/modul2/34a7a0ae-669e-4449-9f60-ad17563021c8.png"
   },
   {
    "name": "Ankara Üniversitesi Radyo İlef",
@@ -2155,7 +2286,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://cdn.powergroup.com.tr/image/500x500/powerapp/channels/v3/logo_884.png?v=5"
   },
   {
    "name": "Radyo Bilkent",
@@ -2163,7 +2295,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.radyobilkent.com/images/splash_screens/icon.png"
   },
   {
    "name": "RadioTEDU",
@@ -2171,7 +2304,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://radiotedu.com/wp-content/uploads/2026/08/radiotedu-station-logos-v2/radiotedu.png"
   },
   {
    "name": "ST Endüstri Radyo",
@@ -2187,7 +2321,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://radioaurastorage2.blob.core.windows.net/music-files/station-branding/radyoaura/logo.jpg"
   },
   {
    "name": "Coastiva Radio",
@@ -2195,7 +2330,8 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": true,
+   "favicon": "https://www.coastiva.travel/icons/icon-192x192.png"
   },
   {
    "name": "Kurd1 FM",
