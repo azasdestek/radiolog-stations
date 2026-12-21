@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-21T05:58:58Z",
+ "updated": "2026-12-21T10:33:06Z",
  "stations": [
   {
    "name": "Süper FM",
@@ -1853,7 +1853,7 @@
    "countryCode": "TR",
    "tags": "yerel",
    "favicon": "https://radyoyaren.com.tr/fav/apple-touch-icon.png",
-   "ok": false
+   "ok": true
   },
   {
    "name": "Yaren FM",
