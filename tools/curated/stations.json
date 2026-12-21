@@ -1223,11 +1223,12 @@
   },
   {
     "name": "Danceland",
-    "url": "https://moondigitaledge.radyotvonline.net/danceland/playlist.m3u8",
+    "url": "https://likeradiostream.com/danceland",
     "country": "Türkiye",
     "countryCode": "TR",
     "tags": "dans",
-    "favicon": null
+    "favicon": "https://like.radio/favicon.ico",
+    "uuid": "b09f14f7-291b-4845-980a-3b44a8926138"
   },
   {
     "name": "Danceland Anthems",

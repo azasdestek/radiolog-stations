@@ -1,124 +1,144 @@
 {
   "fails": {
     "https://dijimedya.radyotvonline.net/numberone": {
-      "days": 32,
-      "last": "2026-12-20"
+      "days": 33,
+      "last": "2026-12-21"
     },
     "https://ssldyg2.radyotvonline.net/live/bestofyabanci.stream/chunklist.m3u8": {
-      "days": 32,
-      "last": "2026-12-20"
+      "days": 33,
+      "last": "2026-12-21"
     },
     "https://ssl4.radyotvonline.com/radyohome/therockradio.stream/playlist.m3u8": {
-      "days": 32,
-      "last": "2026-12-20"
+      "days": 33,
+      "last": "2026-12-21"
     },
     "https://ciner.daioncdn.net/haberturktv/haberturktv_1080p.m3u8": {
-      "days": 32,
-      "last": "2026-12-20"
+      "days": 33,
+      "last": "2026-12-21"
     },
     "https://canliyayin.semerkandradyo.com.tr/hls/Radyo/playlist.m3u8": {
-      "days": 32,
-      "last": "2026-12-20"
+      "days": 33,
+      "last": "2026-12-21"
     },
     "https://yayin.moralfm.com.tr:8000/moralfm": {
-      "days": 32,
-      "last": "2026-12-20"
+      "days": 33,
+      "last": "2026-12-21"
     },
     "https://anadolu.liderhost.com.tr:10929/": {
-      "days": 32,
-      "last": "2026-12-20"
+      "days": 33,
+      "last": "2026-12-21"
     },
     "https://radyo.duhnet.tv/ak_dtvh_slowturk": {
-      "days": 32,
-      "last": "2026-12-20"
+      "days": 33,
+      "last": "2026-12-21"
     },
     "https://moondigitaledge.radyotvonline.net/easyland/playlist.m3u8": {
-      "days": 32,
-      "last": "2026-12-20"
+      "days": 33,
+      "last": "2026-12-21"
     },
     "https://ssl120.radyotelekom.com.tr/8678/stream": {
-      "days": 32,
-      "last": "2026-12-20"
+      "days": 33,
+      "last": "2026-12-21"
     },
     "https://edge.taksimbilisim.com/radyo2000/bant1/icecast.audio": {
-      "days": 32,
-      "last": "2026-12-20"
+      "days": 33,
+      "last": "2026-12-21"
     },
     "https://moondigitalmaster.radyotvonline.net/kentfm/playlist.m3u8": {
-      "days": 32,
-      "last": "2026-12-20"
+      "days": 33,
+      "last": "2026-12-21"
     },
     "https://anadolu.liderhost.com.tr:10921/": {
-      "days": 32,
-      "last": "2026-12-20"
+      "days": 33,
+      "last": "2026-12-21"
     },
     "https://megaradyoiskenderun.ozelip.com/8024/stream": {
-      "days": 32,
-      "last": "2026-12-20"
+      "days": 33,
+      "last": "2026-12-21"
     },
     "https://halktv.daioncdn.net/halktv/halktv_1080p.m3u8": {
-      "days": 32,
-      "last": "2026-12-20"
+      "days": 33,
+      "last": "2026-12-21"
     },
     "https://radyo.ilef.net/stream": {
-      "days": 32,
-      "last": "2026-12-20"
+      "days": 33,
+      "last": "2026-12-21"
     },
     "https://radyo1.radyo-dinle.tc/playdanceradio/stream": {
-      "days": 30,
-      "last": "2026-12-20"
+      "days": 31,
+      "last": "2026-12-21"
     },
     "https://studio25.radiolize.com/radio/8200/radio.mp3": {
-      "days": 18,
-      "last": "2026-12-20"
+      "days": 19,
+      "last": "2026-12-21"
     },
     "https://23623.live.streamtheworld.com/SC009_SO1AAC.aac": {
-      "days": 17,
-      "last": "2026-12-20"
+      "days": 18,
+      "last": "2026-12-21"
     },
     "http://160.75.86.29:8088/ituklasikmp3": {
-      "days": 10,
-      "last": "2026-12-20"
-    },
-    "https://sslyayin.netyayin.net/tempo/stream": {
-      "days": 3,
-      "last": "2026-12-20"
+      "days": 11,
+      "last": "2026-12-21"
     },
     "https://yayin.radyomadyo.com:8002/": {
-      "days": 2,
-      "last": "2026-12-20"
+      "days": 3,
+      "last": "2026-12-21"
     },
     "https://yayin.radyomadyo.com:8004/stream": {
-      "days": 2,
-      "last": "2026-12-20"
+      "days": 3,
+      "last": "2026-12-21"
     },
     "https://yayin.radyomadyo.com:8006/stream": {
-      "days": 2,
-      "last": "2026-12-20"
+      "days": 3,
+      "last": "2026-12-21"
     },
     "https://yayin.radyomadyo.com:8008/stream": {
-      "days": 2,
-      "last": "2026-12-20"
-    },
-    "https://yayin.radyomadyo.com:9400/stream": {
-      "days": 2,
-      "last": "2026-12-20"
-    },
-    "https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8": {
-      "days": 1,
-      "last": "2026-12-20"
-    },
-    "https://listen.powerapp.com.tr/powerturkdans/abr/playlist.m3u8": {
-      "days": 1,
-      "last": "2026-12-20"
-    },
-    "https://live.powerapp.com.tr/powerturkrap/abr/playlist.m3u8": {
-      "days": 1,
-      "last": "2026-12-20"
+      "days": 3,
+      "last": "2026-12-21"
     },
     "https://sslyayin.radyoyayini.com:7097/stream": {
+      "days": 2,
+      "last": "2026-12-21"
+    },
+    "https://moondigitaledge.radyotvonline.net/popland/playlist.m3u8": {
       "days": 1,
-      "last": "2026-12-20"
+      "last": "2026-12-21"
+    },
+    "https://moondigitaledge.radyotvonline.net/garajradyo/playlist.m3u8": {
+      "days": 1,
+      "last": "2026-12-21"
+    },
+    "https://yayin5.radyohizmeti.com/8090/stream": {
+      "days": 1,
+      "last": "2026-12-21"
+    },
+    "https://radyodinle.cansuyufm.com/17175/stream": {
+      "days": 1,
+      "last": "2026-12-21"
+    },
+    "https://moondigitaledge.radyotvonline.net/classicland/playlist.m3u8": {
+      "days": 1,
+      "last": "2026-12-21"
+    },
+    "https://moondigitaledge.radyotvonline.net/discoland/playlist.m3u8": {
+      "days": 1,
+      "last": "2026-12-21"
+    },
+    "https://moondigitaledge.radyotvonline.net/houseland/playlist.m3u8": {
+      "days": 1,
+      "last": "2026-12-21"
+    },
+    "https://moondigitaledge.radyotvonline.net/radyolanddoksanlar/playlist.m3u8": {
+      "days": 1,
+      "last": "2026-12-21"
+    },
+    "https://moondigitaledge.radyotvonline.net/akustikland/playlist.m3u8": {
+      "days": 1,
+      "last": "2026-12-21"
+    },
+    "https://yarenfmn.80.yayin.com.tr/stream": {
+      "days": 1,
+      "last": "2026-12-21"
     }
   },
   "replacements": {
@@ -130,6 +150,7 @@
     "https://29083.live.streamtheworld.com/RADIO_MYDONOSE128AAC.aac": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_MYDONOSE128AAC.aac?/;stream.mp3",
     "http://22653.live.streamtheworld.com/BORUSAN_KLASIKAAC_SC": "http://25633.live.streamtheworld.com/BORUSAN_KLASIKAAC_SC",
     "https://listen.powerapp.com.tr/powerfm/256/chunks.m3u8": "https://live.powerapp.com.tr/powerfmadver/mpeg/icecast.audio",
-    "https://babaradyo.turkhosted.com/best/babaradyo.stream/playlist.m3u8": "http://officialbabaradyo.radyotvonline.net/babaofficial"
+    "https://babaradyo.turkhosted.com/best/babaradyo.stream/playlist.m3u8": "http://officialbabaradyo.radyotvonline.net/babaofficial",
+    "https://moondigitaledge.radyotvonline.net/danceland/playlist.m3u8": "https://likeradiostream.com/danceland"
   }
 }

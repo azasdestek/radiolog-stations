@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-20T09:22:23Z",
+ "updated": "2026-12-21T05:58:58Z",
  "stations": [
   {
    "name": "Süper FM",
@@ -1308,10 +1308,12 @@
   },
   {
    "name": "Danceland",
-   "url": "https://moondigitaledge.radyotvonline.net/danceland/playlist.m3u8",
+   "url": "https://likeradiostream.com/danceland",
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "dans",
+   "favicon": "https://like.radio/favicon.ico",
+   "uuid": "b09f14f7-291b-4845-980a-3b44a8926138",
    "ok": true
   },
   {
@@ -1851,7 +1853,7 @@
    "countryCode": "TR",
    "tags": "yerel",
    "favicon": "https://radyoyaren.com.tr/fav/apple-touch-icon.png",
-   "ok": true
+   "ok": false
   },
   {
    "name": "Yaren FM",
@@ -1894,7 +1896,7 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": false
+   "ok": true
   },
   {
    "name": "Radyo Mezopotamya",
@@ -2072,7 +2074,7 @@
    "countryCode": "TR",
    "tags": "yerel",
    "favicon": "https://hatayradyosu.com/resgenel/radyo/tempo.jpg",
-   "ok": false
+   "ok": true
   },
   {
    "name": "Renk FM Hatay",
@@ -2376,6 +2378,7 @@
   "https://29083.live.streamtheworld.com/RADIO_MYDONOSE128AAC.aac": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_MYDONOSE128AAC.aac?/;stream.mp3",
   "http://22653.live.streamtheworld.com/BORUSAN_KLASIKAAC_SC": "http://25633.live.streamtheworld.com/BORUSAN_KLASIKAAC_SC",
   "https://listen.powerapp.com.tr/powerfm/256/chunks.m3u8": "https://live.powerapp.com.tr/powerfmadver/mpeg/icecast.audio",
-  "https://babaradyo.turkhosted.com/best/babaradyo.stream/playlist.m3u8": "http://officialbabaradyo.radyotvonline.net/babaofficial"
+  "https://babaradyo.turkhosted.com/best/babaradyo.stream/playlist.m3u8": "http://officialbabaradyo.radyotvonline.net/babaofficial",
+  "https://moondigitaledge.radyotvonline.net/danceland/playlist.m3u8": "https://likeradiostream.com/danceland"
  }
 }
