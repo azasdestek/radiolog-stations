@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-21T10:33:06Z",
+ "updated": "2026-12-22T10:12:18Z",
  "stations": [
   {
    "name": "Süper FM",
@@ -277,7 +277,7 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
-   "ok": true
+   "ok": false
   },
   {
    "name": "Number One Türk",
@@ -488,7 +488,7 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "rock",
-   "ok": true
+   "ok": false
   },
   {
    "name": "The Rock Radio",
@@ -912,7 +912,7 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "klasik",
-   "ok": true
+   "ok": false
   },
   {
    "name": "Pal Doğa",
@@ -1330,7 +1330,7 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "dans",
-   "ok": true
+   "ok": false
   },
   {
    "name": "Houseland",
@@ -1338,7 +1338,7 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "dans",
-   "ok": true
+   "ok": false
   },
   {
    "name": "Loops Radio House",
@@ -1500,7 +1500,7 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "retro",
-   "ok": true
+   "ok": false
   },
   {
    "name": "Altın Şarkılar",
@@ -1648,7 +1648,7 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "chill",
-   "ok": true
+   "ok": false
   },
   {
    "name": "Kıyı Gece",
@@ -1861,7 +1861,7 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": false
   },
   {
    "name": "Radyo Kent",
