@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-23T09:58:41Z",
+ "updated": "2026-12-24T10:20:52Z",
  "stations": [
   {
    "name": "Süper FM",
@@ -148,7 +148,7 @@
   },
   {
    "name": "Virgin Radio Türkiye",
-   "url": "http://29344.live.streamtheworld.com:3690/VIRGIN_RADIO_SC",
+   "url": "http://25443.live.streamtheworld.com/VIRGIN_RADIO_SC",
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "pop",
@@ -2374,11 +2374,12 @@
   "https://live.sinirsizhost.com.tr/8056/": "https://live.sinirsizhost.com.tr/8056/;",
   "http://yayin.liderhost.net:8028/;": "https://anadolu.liderhost.com.tr/8028/stream",
   "http://23543.live.streamtheworld.com/BORUSAN_KLASIKAAC_SC": "http://25633.live.streamtheworld.com/BORUSAN_KLASIKAAC_SC",
-  "http://29103.live.streamtheworld.com/VIRGIN_RADIO_SC": "http://29344.live.streamtheworld.com:3690/VIRGIN_RADIO_SC",
+  "http://29103.live.streamtheworld.com/VIRGIN_RADIO_SC": "http://25443.live.streamtheworld.com/VIRGIN_RADIO_SC",
   "https://29083.live.streamtheworld.com/RADIO_MYDONOSE128AAC.aac": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_MYDONOSE128AAC.aac?/;stream.mp3",
   "http://22653.live.streamtheworld.com/BORUSAN_KLASIKAAC_SC": "http://25633.live.streamtheworld.com/BORUSAN_KLASIKAAC_SC",
   "https://listen.powerapp.com.tr/powerfm/256/chunks.m3u8": "https://live.powerapp.com.tr/powerfmadver/mpeg/icecast.audio",
   "https://babaradyo.turkhosted.com/best/babaradyo.stream/playlist.m3u8": "http://officialbabaradyo.radyotvonline.net/babaofficial",
-  "https://moondigitaledge.radyotvonline.net/danceland/playlist.m3u8": "https://likeradiostream.com/danceland"
+  "https://moondigitaledge.radyotvonline.net/danceland/playlist.m3u8": "https://likeradiostream.com/danceland",
+  "http://29344.live.streamtheworld.com:3690/VIRGIN_RADIO_SC": "http://25443.live.streamtheworld.com/VIRGIN_RADIO_SC"
  }
 }
