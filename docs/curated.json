@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-26T09:57:39Z",
+ "updated": "2026-12-27T10:17:41Z",
  "stations": [
   {
    "name": "Süper FM",
@@ -505,7 +505,7 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "rock",
-   "ok": false
+   "ok": true
   },
   {
    "name": "Türk Rock FM",
