@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-28T11:28:16Z",
+ "updated": "2026-12-29T10:59:45Z",
  "stations": [
   {
    "name": "Süper FM",
@@ -1365,7 +1365,7 @@
    "countryCode": "TR",
    "tags": "dans",
    "favicon": "https://loopsradio.com/wp-content/uploads/2023/09/cropped-Favicon-192x192.png",
-   "ok": true
+   "ok": false
   },
   {
    "name": "Loops Radio Elektronica",
