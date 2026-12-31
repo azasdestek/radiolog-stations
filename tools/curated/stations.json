@@ -444,11 +444,12 @@
   },
   {
     "name": "Garaj Radyo",
-    "url": "https://moondigitaledge.radyotvonline.net/garajradyo/playlist.m3u8",
+    "url": "https://stream.radyotvonline.net/hls/play/radyoland_garaj.m3u8",
     "country": "Türkiye",
     "countryCode": "TR",
     "tags": "rock",
-    "favicon": null
+    "favicon": null,
+    "uuid": "1a59e1f2-f1c1-46ae-87b1-cd8307b28dd0"
   },
   {
     "name": "The Rock Radio",
@@ -846,11 +847,12 @@
   },
   {
     "name": "Classicland",
-    "url": "https://moondigitaledge.radyotvonline.net/classicland/playlist.m3u8",
+    "url": "https://stream.radyotvonline.net/hls/play/radyoland_classicland.m3u8",
     "country": "Türkiye",
     "countryCode": "TR",
     "tags": "klasik",
-    "favicon": null
+    "favicon": null,
+    "uuid": "8bdc627c-50ba-4e6f-a6c3-d55a1f406c45"
   },
   {
     "name": "Pal Doğa",
@@ -1240,19 +1242,21 @@
   },
   {
     "name": "Discoland",
-    "url": "https://moondigitaledge.radyotvonline.net/discoland/playlist.m3u8",
+    "url": "https://stream.radyotvonline.net/hls/play/radyoland_discoland.m3u8",
     "country": "Türkiye",
     "countryCode": "TR",
     "tags": "dans",
-    "favicon": null
+    "favicon": null,
+    "uuid": "0763a0c0-bd4a-4b63-a2b3-aec7577ba2b3"
   },
   {
     "name": "Houseland",
-    "url": "https://moondigitaledge.radyotvonline.net/houseland/playlist.m3u8",
+    "url": "https://stream.radyotvonline.net/hls/play/radyoland_houseland.m3u8",
     "country": "Türkiye",
     "countryCode": "TR",
     "tags": "dans",
-    "favicon": null
+    "favicon": null,
+    "uuid": "d0403a67-7c76-4f5c-8bad-b5a7109f8f75"
   },
   {
     "name": "Loops Radio House",
@@ -1272,11 +1276,12 @@
   },
   {
     "name": "Loops Radio Progressive",
-    "url": "https://progressive.ozelip.com/7670/stream",
+    "url": "https://n227.ozelip.com/8094/stream",
     "country": "Türkiye",
     "countryCode": "TR",
     "tags": "dans",
-    "favicon": "https://loopsradio.com/wp-content/uploads/2023/09/cropped-Favicon-192x192.png"
+    "favicon": "https://loopsradio.com/wp-content/uploads/2023/09/cropped-Favicon-192x192.png",
+    "uuid": "8ca3ebf9-2287-45d5-856c-3844193b184d"
   },
   {
     "name": "Loops Radio Elektronica",
@@ -1528,11 +1533,12 @@
   },
   {
     "name": "Easyland",
-    "url": "https://moondigitaledge.radyotvonline.net/easyland/playlist.m3u8",
+    "url": "https://stream.radyotvonline.net/hls/play/radyoland_easyland.m3u8",
     "country": "Türkiye",
     "countryCode": "TR",
     "tags": "chill",
-    "favicon": null
+    "favicon": null,
+    "uuid": "90a2d737-1678-48f3-a8c3-e4708c44e04e"
   },
   {
     "name": "Relax Home",
@@ -1544,11 +1550,12 @@
   },
   {
     "name": "Akustikland",
-    "url": "https://moondigitaledge.radyotvonline.net/akustikland/playlist.m3u8",
+    "url": "https://stream.radyotvonline.net/hls/play/radyoland_akustikland.m3u8",
     "country": "Türkiye",
     "countryCode": "TR",
     "tags": "chill",
-    "favicon": null
+    "favicon": null,
+    "uuid": "55c5226f-e663-4985-9f71-a8bdf710608b"
   },
   {
     "name": "Kıyı Gece",

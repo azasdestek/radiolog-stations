@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-30T10:45:23Z",
+ "updated": "2026-12-31T10:53:25Z",
  "stations": [
   {
    "name": "Süper FM",
@@ -484,11 +484,12 @@
   },
   {
    "name": "Garaj Radyo",
-   "url": "https://moondigitaledge.radyotvonline.net/garajradyo/playlist.m3u8",
+   "url": "https://stream.radyotvonline.net/hls/play/radyoland_garaj.m3u8",
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "rock",
-   "ok": false
+   "uuid": "1a59e1f2-f1c1-46ae-87b1-cd8307b28dd0",
+   "ok": true
   },
   {
    "name": "The Rock Radio",
@@ -908,11 +909,12 @@
   },
   {
    "name": "Classicland",
-   "url": "https://moondigitaledge.radyotvonline.net/classicland/playlist.m3u8",
+   "url": "https://stream.radyotvonline.net/hls/play/radyoland_classicland.m3u8",
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "klasik",
-   "ok": false
+   "uuid": "8bdc627c-50ba-4e6f-a6c3-d55a1f406c45",
+   "ok": true
   },
   {
    "name": "Pal Doğa",
@@ -1326,19 +1328,21 @@
   },
   {
    "name": "Discoland",
-   "url": "https://moondigitaledge.radyotvonline.net/discoland/playlist.m3u8",
+   "url": "https://stream.radyotvonline.net/hls/play/radyoland_discoland.m3u8",
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "dans",
-   "ok": false
+   "uuid": "0763a0c0-bd4a-4b63-a2b3-aec7577ba2b3",
+   "ok": true
   },
   {
    "name": "Houseland",
-   "url": "https://moondigitaledge.radyotvonline.net/houseland/playlist.m3u8",
+   "url": "https://stream.radyotvonline.net/hls/play/radyoland_houseland.m3u8",
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "dans",
-   "ok": false
+   "uuid": "d0403a67-7c76-4f5c-8bad-b5a7109f8f75",
+   "ok": true
   },
   {
    "name": "Loops Radio House",
@@ -1360,12 +1364,13 @@
   },
   {
    "name": "Loops Radio Progressive",
-   "url": "https://progressive.ozelip.com/7670/stream",
+   "url": "https://n227.ozelip.com/8094/stream",
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "dans",
    "favicon": "https://loopsradio.com/wp-content/uploads/2023/09/cropped-Favicon-192x192.png",
-   "ok": false
+   "uuid": "8ca3ebf9-2287-45d5-856c-3844193b184d",
+   "ok": true
   },
   {
    "name": "Loops Radio Elektronica",
@@ -1628,11 +1633,12 @@
   },
   {
    "name": "Easyland",
-   "url": "https://moondigitaledge.radyotvonline.net/easyland/playlist.m3u8",
+   "url": "https://stream.radyotvonline.net/hls/play/radyoland_easyland.m3u8",
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "chill",
-   "ok": false
+   "uuid": "90a2d737-1678-48f3-a8c3-e4708c44e04e",
+   "ok": true
   },
   {
    "name": "Relax Home",
@@ -1644,11 +1650,12 @@
   },
   {
    "name": "Akustikland",
-   "url": "https://moondigitaledge.radyotvonline.net/akustikland/playlist.m3u8",
+   "url": "https://stream.radyotvonline.net/hls/play/radyoland_akustikland.m3u8",
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "chill",
-   "ok": false
+   "uuid": "55c5226f-e663-4985-9f71-a8bdf710608b",
+   "ok": true
   },
   {
    "name": "Kıyı Gece",
@@ -2380,6 +2387,13 @@
   "https://listen.powerapp.com.tr/powerfm/256/chunks.m3u8": "https://live.powerapp.com.tr/powerfmadver/mpeg/icecast.audio",
   "https://babaradyo.turkhosted.com/best/babaradyo.stream/playlist.m3u8": "http://officialbabaradyo.radyotvonline.net/babaofficial",
   "https://moondigitaledge.radyotvonline.net/danceland/playlist.m3u8": "https://likeradiostream.com/danceland",
-  "http://29344.live.streamtheworld.com:3690/VIRGIN_RADIO_SC": "http://25443.live.streamtheworld.com/VIRGIN_RADIO_SC"
+  "http://29344.live.streamtheworld.com:3690/VIRGIN_RADIO_SC": "http://25443.live.streamtheworld.com/VIRGIN_RADIO_SC",
+  "https://moondigitaledge.radyotvonline.net/garajradyo/playlist.m3u8": "https://stream.radyotvonline.net/hls/play/radyoland_garaj.m3u8",
+  "https://moondigitaledge.radyotvonline.net/classicland/playlist.m3u8": "https://stream.radyotvonline.net/hls/play/radyoland_classicland.m3u8",
+  "https://moondigitaledge.radyotvonline.net/discoland/playlist.m3u8": "https://stream.radyotvonline.net/hls/play/radyoland_discoland.m3u8",
+  "https://moondigitaledge.radyotvonline.net/houseland/playlist.m3u8": "https://stream.radyotvonline.net/hls/play/radyoland_houseland.m3u8",
+  "https://progressive.ozelip.com/7670/stream": "https://n227.ozelip.com/8094/stream",
+  "https://moondigitaledge.radyotvonline.net/easyland/playlist.m3u8": "https://stream.radyotvonline.net/hls/play/radyoland_easyland.m3u8",
+  "https://moondigitaledge.radyotvonline.net/akustikland/playlist.m3u8": "https://stream.radyotvonline.net/hls/play/radyoland_akustikland.m3u8"
  }
 }
