@@ -1,104 +1,108 @@
 {
   "fails": {
     "https://dijimedya.radyotvonline.net/numberone": {
-      "days": 43,
-      "last": "2026-12-31"
+      "days": 44,
+      "last": "2027-01-01"
     },
     "https://ssldyg2.radyotvonline.net/live/bestofyabanci.stream/chunklist.m3u8": {
-      "days": 43,
-      "last": "2026-12-31"
+      "days": 44,
+      "last": "2027-01-01"
     },
     "https://ssl4.radyotvonline.com/radyohome/therockradio.stream/playlist.m3u8": {
-      "days": 43,
-      "last": "2026-12-31"
+      "days": 44,
+      "last": "2027-01-01"
     },
     "https://ciner.daioncdn.net/haberturktv/haberturktv_1080p.m3u8": {
-      "days": 43,
-      "last": "2026-12-31"
+      "days": 44,
+      "last": "2027-01-01"
     },
     "https://canliyayin.semerkandradyo.com.tr/hls/Radyo/playlist.m3u8": {
-      "days": 43,
-      "last": "2026-12-31"
+      "days": 44,
+      "last": "2027-01-01"
     },
     "https://yayin.moralfm.com.tr:8000/moralfm": {
-      "days": 43,
-      "last": "2026-12-31"
+      "days": 44,
+      "last": "2027-01-01"
     },
     "https://anadolu.liderhost.com.tr:10929/": {
-      "days": 43,
-      "last": "2026-12-31"
+      "days": 44,
+      "last": "2027-01-01"
     },
     "https://radyo.duhnet.tv/ak_dtvh_slowturk": {
-      "days": 43,
-      "last": "2026-12-31"
+      "days": 44,
+      "last": "2027-01-01"
     },
     "https://ssl120.radyotelekom.com.tr/8678/stream": {
-      "days": 43,
-      "last": "2026-12-31"
+      "days": 44,
+      "last": "2027-01-01"
     },
     "https://edge.taksimbilisim.com/radyo2000/bant1/icecast.audio": {
-      "days": 43,
-      "last": "2026-12-31"
+      "days": 44,
+      "last": "2027-01-01"
     },
     "https://moondigitalmaster.radyotvonline.net/kentfm/playlist.m3u8": {
-      "days": 43,
-      "last": "2026-12-31"
+      "days": 44,
+      "last": "2027-01-01"
     },
     "https://anadolu.liderhost.com.tr:10921/": {
-      "days": 43,
-      "last": "2026-12-31"
+      "days": 44,
+      "last": "2027-01-01"
     },
     "https://megaradyoiskenderun.ozelip.com/8024/stream": {
-      "days": 43,
-      "last": "2026-12-31"
+      "days": 44,
+      "last": "2027-01-01"
     },
     "https://halktv.daioncdn.net/halktv/halktv_1080p.m3u8": {
-      "days": 43,
-      "last": "2026-12-31"
+      "days": 44,
+      "last": "2027-01-01"
     },
     "https://radyo.ilef.net/stream": {
-      "days": 43,
-      "last": "2026-12-31"
+      "days": 44,
+      "last": "2027-01-01"
     },
     "https://radyo1.radyo-dinle.tc/playdanceradio/stream": {
-      "days": 41,
-      "last": "2026-12-31"
+      "days": 42,
+      "last": "2027-01-01"
     },
     "https://studio25.radiolize.com/radio/8200/radio.mp3": {
-      "days": 29,
-      "last": "2026-12-31"
+      "days": 30,
+      "last": "2027-01-01"
     },
     "https://23623.live.streamtheworld.com/SC009_SO1AAC.aac": {
-      "days": 28,
-      "last": "2026-12-31"
+      "days": 29,
+      "last": "2027-01-01"
     },
     "http://160.75.86.29:8088/ituklasikmp3": {
-      "days": 21,
-      "last": "2026-12-31"
+      "days": 22,
+      "last": "2027-01-01"
     },
     "https://yayin.radyomadyo.com:8002/": {
-      "days": 13,
-      "last": "2026-12-31"
+      "days": 14,
+      "last": "2027-01-01"
     },
     "https://yayin.radyomadyo.com:8004/stream": {
-      "days": 13,
-      "last": "2026-12-31"
+      "days": 14,
+      "last": "2027-01-01"
     },
     "https://yayin.radyomadyo.com:8006/stream": {
-      "days": 13,
-      "last": "2026-12-31"
+      "days": 14,
+      "last": "2027-01-01"
     },
     "https://yayin.radyomadyo.com:8008/stream": {
-      "days": 13,
-      "last": "2026-12-31"
+      "days": 14,
+      "last": "2027-01-01"
     },
     "https://moondigitaledge.radyotvonline.net/popland/playlist.m3u8": {
-      "days": 11,
-      "last": "2026-12-31"
+      "days": 12,
+      "last": "2027-01-01"
     },
     "https://moondigitaledge.radyotvonline.net/radyolanddoksanlar/playlist.m3u8": {
-      "days": 11,
-      "last": "2026-12-31"
+      "days": 12,
+      "last": "2027-01-01"
+    },
+    "https://endustriradyo.radyotvonline.net/endustriradyo": {
+      "days": 1,
+      "last": "2027-01-01"
     }
   },
   "replacements": {
