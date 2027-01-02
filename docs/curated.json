@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2027-01-01T11:03:32Z",
+ "updated": "2027-01-02T10:21:52Z",
  "stations": [
   {
    "name": "Süper FM",
@@ -634,7 +634,7 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "haber",
-   "ok": true
+   "ok": false
   },
   {
    "name": "Radyospor",
@@ -2323,7 +2323,7 @@
    "country": "Türkiye",
    "countryCode": "TR",
    "tags": "yerel",
-   "ok": true
+   "ok": false
   },
   {
    "name": "Radyo Aura",
